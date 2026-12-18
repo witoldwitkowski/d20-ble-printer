@@ -57,6 +57,7 @@ Then wait for the notification `1C 0F 0C 0D` (see below) before disconnecting.
   solid areas was tested and ruled out.
 
 ## Not tried
+- The status query used by the YHK/C15 family printers, `1E 47 03` (answered there with text like `VOLT=7720mv`). Planned, not yet sent to a D20. Probe idea: subscribe to FF02, send it, log every notification, watch the paper for a stray character.
 - Speed command `10 FF C0 nn`, other paper types (`10 FF 84 01/02`), battery or
   status queries, multi-label batches, the Lujiang enable/stop pair
   (`10 FF F1 03` / `10 FF F1 45`), very long prints. Do not send `10 FF 04`
